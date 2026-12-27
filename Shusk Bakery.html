@@ -250,7 +250,7 @@ function frame(t){
   const k=Math.min(ease(p/.38),ease((.94-p)/.32));
   parts.forEach(([o,y,d])=>o.position.y=y+d*k);
   all.rotation.y=(still?0:t/6000)+p*3;
-  const dist=(2.07+k*.75)/(.2867*Math.min(1,cam.aspect)),a=.52-k*.22-my*.12,mid=.3*k;
+  const dist=(2.07+k*.75)/(.235*Math.min(1,cam.aspect)),a=.52-k*.22-my*.12,mid=.3*k;
   cam.position.set(mx*.8,mid+dist*Math.sin(a),dist*Math.cos(a));cam.lookAt(0,mid,0);
   const n=p<.08?0:p>.86?1:-1;caps.forEach((c,i)=>c.classList.toggle('on',i===n));
   h1el.style.opacity=1-ease(p/.1);
